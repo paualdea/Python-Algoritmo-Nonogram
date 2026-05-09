@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ee7ebcbe-21ed-4cc5-bd68-dfc066a75809" name="Changes" comment="Creación repositorio">
-      <change afterPath="$PROJECT_DIR$/.gitlab-ci.yml" afterDir="false" />
+    <list default="true" id="ee7ebcbe-21ed-4cc5-bd68-dfc066a75809" name="Changes" comment="Añadir CI de GitLab">
+      <change afterPath="$PROJECT_DIR$/nonogram/solucionador.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/nonogram/tablero.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,6 +34,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -54,7 +57,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778317844797</updated>
-      <workItem from="1778317845454" duration="1429000" />
+      <workItem from="1778317845454" duration="4411000" />
     </task>
     <task id="LOCAL-00001" summary="Creación repositorio">
       <option name="closed" value="true" />
@@ -64,7 +67,15 @@
       <option name="project" value="LOCAL" />
       <updated>1778318504148</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Añadir CI de GitLab">
+      <option name="closed" value="true" />
+      <created>1778319287765</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1778319287765</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -75,6 +86,10 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Creación repositorio" />
-    <option name="LAST_COMMIT_MESSAGE" value="Creación repositorio" />
+    <MESSAGE value="Añadir CI de GitLab" />
+    <option name="LAST_COMMIT_MESSAGE" value="Añadir CI de GitLab" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Python_Algoritmo_Nonogram$main.coverage" NAME="main Coverage Results" MODIFIED="1778322132931" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
