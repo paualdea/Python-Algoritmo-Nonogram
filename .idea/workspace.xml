@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ee7ebcbe-21ed-4cc5-bd68-dfc066a75809" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="ee7ebcbe-21ed-4cc5-bd68-dfc066a75809" name="Changes" comment="Creación repositorio">
+      <change afterPath="$PROJECT_DIR$/.gitlab-ci.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,11 +54,27 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1778317844797</updated>
-      <workItem from="1778317845454" duration="402000" />
+      <workItem from="1778317845454" duration="1429000" />
     </task>
+    <task id="LOCAL-00001" summary="Creación repositorio">
+      <option name="closed" value="true" />
+      <created>1778318504148</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778318504148</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".gitlab-ci.yml" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Creación repositorio" />
+    <option name="LAST_COMMIT_MESSAGE" value="Creación repositorio" />
   </component>
 </project>
